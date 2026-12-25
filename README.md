@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="Price Predictor: Estimates Navi Mumbai home prices with a trained XGBoost model." width="100%" />
+</p>
+
 # Navi Mumbai House Price Prediction System
 
 A full-stack machine learning application to predict house prices in Navi Mumbai based on historical market data (2500+ transactions).
