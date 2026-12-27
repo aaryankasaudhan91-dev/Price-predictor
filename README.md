@@ -36,7 +36,7 @@ A full-stack machine learning application to predict house prices in Navi Mumbai
 
 ### 1. Prerequisites
 - Python 3.9+
-- Node.js 18+
+- Node.js 20.9+
 - npm
 
 ### 2. Installation
